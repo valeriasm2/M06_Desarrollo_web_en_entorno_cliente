@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="perfiles" value="">Cargar Perfiles</button>
+    <div id="contenedor"></div>
+    <script>
+        const contenedor = document.getElementById("contenedor");
+        document.getElementById("perfiles").addEventListener("click", () => {
+            fetch("perfiles.json")
+            .then(Response => Response.json())
+            .then(Perfiles => {
+                Perfiles.forEach(perfil => {
+                    const containerPerfil = document.createElement('div');
+                    containerPerfil.innerHTML = 
+                    `<h1>${perfil.nombre}</h1>
+                    <h2>${perfil.email}</h2>
+                    <h2>${perfil.intereses}</h2>
+                    <ul>${perfil.intereses.forEach(interes => `<li>${interes}</li>`)} </ul>
+                    <img src"${perfil.foto}" alt="${perfil.foto}"/>
+
+                    `;
+                    contenedor.appendChild(containerPerfil);
+                });
+            });
+        });
+    </script>
+    
+</body>
+</html>

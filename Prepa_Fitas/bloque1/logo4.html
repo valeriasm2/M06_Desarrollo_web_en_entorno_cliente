@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="letra"></p>
+
+    <p id="resultado"></p>
+
+    <script>
+    const letra = String.fromCharCode(65 + Math.floor(Math.random() * 26));
+        document.getElementById("letra").innerText = letra;
+
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key.toUpperCase() === letra) {
+            document.getElementById("resultado").innerText = "Correcto ✅";
+        } else {
+            document.getElementById("resultado").innerText = "Error ❌";
+        }
+    });
+    </script>
+    
+</body>
+</html>

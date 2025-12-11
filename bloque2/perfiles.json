@@ -1,0 +1,14 @@
+[
+    {
+      "nombre": "Ana",
+      "email": "ana@mail.com",
+      "intereses": ["música", "lectura"],
+      "foto": "ana.jpg"
+    },
+    {
+      "nombre": "Luis",
+      "email": "luis@mail.com",
+      "intereses": ["deporte", "cine"],
+      "foto": "luis.jpg"
+    }
+  ]
